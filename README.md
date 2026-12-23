@@ -1,10 +1,10 @@
 <div align="center">
   <h1>Hi there, I'm Taimoor Hassan 👋</h1>
   <p>
-    <strong>Founder & Engineering Leader at <a href="https://www.gloudtechsolutions.com">Gloud Tech Solutions</a></strong>
+    <strong>Co-founder & CEO at <a href="https://www.gloudtechsolutions.com">Gloud Tech Solutions</a></strong>
   </p>
   <p>
-    📍 <em>Dublin, Ireland 🇮🇪 • Islamabad, Pakistan 🇵🇰</em>
+    📍 <em>Dublin, Ireland 🇮🇪</em>
   </p>
 
   <p>
@@ -16,28 +16,27 @@
 
 ---
 
-### 🚀 About Me & What I Do
+### What I work on
 
-I am an engineering leader and principal full-stack architect with over a decade of experience designing, scaling, and operating distributed web platforms, mobile products, and cloud infrastructure.
+I’m a software engineer based in Dublin. I’ve spent over a decade working on distributed systems, mobile products and cloud infrastructure. I’m particularly interested in how teams can change a running system without disrupting the people who depend on it.
 
-As the founder of **[Gloud Tech Solutions](https://www.gloudtechsolutions.com)**, I lead a high-velocity dual-hub engineering model connecting **Dublin** and **Islamabad**. We partner with funded startups, enterprise firms, and tech founders across Europe, North America, and Pakistan to ship production-grade software with planned timezone overlap and rigorous delivery standards.
+I co-founded **Gloud Tech Solutions**, a software development company based in Haripur, Pakistan. I coordinate projects from Dublin and work with engineers in Islamabad. Explore our [software development services](https://www.gloudtechsolutions.com/services) and [public engineering examples](https://www.gloudtechsolutions.com/work).
 
-- 🏢 **Current Focus**: Scaling [Gloud Tech Solutions](https://www.gloudtechsolutions.com) across web, mobile, and cloud engineering.
-- ⚡ **Specialties**: Next.js full-stack architecture, React Native cross-platform apps, cloud-native DevOps (AWS/GCP), and generative AI / technical SEO optimization.
-- 🌍 **Dual-Hub Execution**: Combining European strategic governance (Dublin) with high-output engineering delivery (Islamabad).
+### Gloud Tech Solutions demo projects
 
----
+These four prototypes illustrate product ideas. They use example scenarios and were not delivered to clients.
 
-### 🏢 Featured Client Deliveries at Gloud Tech Solutions
+| Demo | What it explores | Selected technologies |
+|---|---|---|
+| **PakLogix** | How a dispatcher could track vehicles and assign freight | Next.js, Node.js, PostgreSQL, Redis |
+| **KisanAgri** | How farmers could apply for a loan from a mobile device | React Native, FastAPI, PostgreSQL |
+| **Crescent Textile** | How wholesale buyers could place orders in different currencies | Next.js, TypeScript, Tailwind CSS |
+| **TabeebCare** | How a clinic could organise video consultations | React, WebRTC, Node.js, MongoDB |
 
-A few recent production platforms engineered and delivered by our team:
+### Engineering notes from Gloud
 
-| Project | Sector | Technology Stack | Key Outcome |
-|:---|:---|:---|:---|
-| **PakLogix** | Logistics & Supply Chain | Next.js, Node.js, PostgreSQL, Redis, React Native, AWS IoT | Real-time GPS telematics & dispatch platform powering 400+ freight haulers with 99.9% uptime. |
-| **KisanAgri** | Agri-Fintech & Micro-Lending | React Native, Python FastAPI, PostgreSQL, Raast Rails | Biometric digital loan origination processing 12,000+ farmer applications under 4 minutes. |
-| **Crescent Textile** | B2B Wholesale Commerce | Next.js, TypeScript, Tailwind, Stripe, SAP Connector | Multi-currency European wholesale ordering portal handling €2.4M in export volume. |
-| **TabeebCare** | Telehealth & Clinic OS | React, Next.js, WebRTC, Node.js, MongoDB, GCP Healthcare | HIPAA-ready video teleconsultation platform serving 45,000+ patients across 40 clinics. |
+- [Migrating a Java monolith to Spring Boot and Kafka](https://www.gloudtechsolutions.com/blog/migrating-java-monoliths-to-spring-boot-3-and-kafka) covers how to plan an incremental migration.
+- [Evaluating document search and citations](https://www.gloudtechsolutions.com/blog/evaluating-private-rag-systems-pgvector-rbac-citations) uses [Ask Ireland](https://github.com/thassan66/ask-ireland) as a public example.
 
 ---
 
@@ -58,21 +57,14 @@ A few recent production platforms engineered and delivered by our team:
 `Amazon Web Services (AWS)` • `Google Cloud Platform (GCP)` • `Docker` • `Kubernetes` • `Terraform` • `Vercel` • `GitHub Actions CI/CD`
 
 **Search, Performance & AI Engine Optimization**  
-`Core Web Vitals (95+ PageSpeed)` • `Technical SEO` • `Generative Engine Optimization (GEO & llms.txt)` • `Schema.org JSON-LD`
+`Core Web Vitals` • `Technical SEO` • `Generative Engine Optimization (GEO & llms.txt)` • `Schema.org JSON-LD`
 
 </div>
 
 ---
 
-### 🤝 How We Can Collaborate
+### Get in touch
 
-Whether you're looking to launch a 0-to-1 product, modernize an aging legacy codebase, or augment your existing engineering squad with senior talent:
+If you’re planning a new product or updating an existing system, [tell us about your project](https://www.gloudtechsolutions.com/contact) or email [info@gloudtechsolutions.com](mailto:info@gloudtechsolutions.com).
 
-- 🌐 **Company Website**: [www.gloudtechsolutions.com](https://www.gloudtechsolutions.com)
-- 💬 **Direct Consultation**: [gloudtechsolutions.com/contact](https://www.gloudtechsolutions.com/contact)
-- 📧 **Direct Email**: [taimoorhassan66@yahoo.com](mailto:taimoorhassan66@yahoo.com) / [info@gloudtechsolutions.com](mailto:info@gloudtechsolutions.com)
-- 💼 **LinkedIn Profile**: [linkedin.com/company/gloud-tech-solutions](https://www.linkedin.com/company/gloud-tech-solutions)
-
-<div align="center">
-  <sub>Built with care & precision • Dublin 🇮🇪 & Islamabad 🇵🇰</sub>
-</div>
+[Gloud Tech Solutions on LinkedIn](https://www.linkedin.com/company/gloud-tech-solutions) · [Personal email](mailto:taimoorhassan66@yahoo.com)
